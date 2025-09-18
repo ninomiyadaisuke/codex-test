@@ -2,65 +2,65 @@ import Link from 'next/link';
 import { Reveal } from '../components/reveal';
 
 const stats = [
-  { label: '導入企業', value: '320+' },
-  { label: '共同作成したドキュメント', value: '48K' },
-  { label: '自動化されたフロー', value: '5.2K' }
+  { label: 'Organizations onboarded', value: '320+' },
+  { label: 'Co-created documents', value: '48K' },
+  { label: 'Automated flows', value: '5.2K' }
 ];
 
 const features = [
   {
-    title: 'インタラクティブなAIキャンバス',
+    title: 'Interactive AI canvas',
     description:
-      'ライブで指示を共有しながらAIと共同編集。マルチカーソルでチーム全体が同じ画面を操作できます。',
-    detail: 'プロジェクトのヒントや生成したアウトラインはすべてリアルタイムで記録されます。'
+      'Co-edit with AI while sharing instructions live. Multi-cursor support keeps the entire team aligned on a single screen.',
+    detail: 'Project hints and generated outlines are captured in real time.'
   },
   {
-    title: 'コンテキストを保つ知識ベース',
+    title: 'Context-preserving knowledge base',
     description:
-      'Codexのナレッジグラフが社内ドキュメントを整理し、AIへの指示に自動で関連情報を添付します。',
-    detail: '権限管理付きで、必要なメンバーだけに情報を共有できます。'
+      "Codex's knowledge graph organizes internal documentation and automatically attaches context to AI prompts.",
+    detail: 'Granular permissions ensure only the right teammates access sensitive information.'
   },
   {
-    title: '承認フローとサンドボックス',
+    title: 'Approval flows and sandboxing',
     description:
-      '安全な承認プロセスと環境分離で、ガバナンス要件を満たしながらAI活用を促進します。',
-    detail: '変更履歴とレビュータスクを自動生成し、監査対応もスムーズ。'
+      'Secure approval processes and isolated environments let you meet governance requirements while scaling AI.',
+    detail: 'Change logs and review tasks generate automatically, simplifying every audit.'
   }
 ];
 
 const flows = [
   {
-    title: 'アイデアを取り込む',
+    title: 'Capture ideas',
     description:
-      'SlackやNotionからインスピレーションを収集し、Codexがベースラインのブリーフを提案します。'
+      'Collect inspiration from Slack and Notion while Codex drafts a baseline brief.'
   },
   {
-    title: 'AIと共に磨き込む',
+    title: 'Refine with AI',
     description:
-      '会話型エージェントがタスク分解・アサインを自動化。必要な質問を先読みして提示します。'
+      'Conversational agents break down and assign tasks automatically, surfacing the next questions you need.'
   },
   {
-    title: '承認と公開',
+    title: 'Approve and launch',
     description:
-      '承認担当者はハイライトされた差分だけを確認し、ワンクリックでプロダクトに反映できます。'
+      'Approvers review highlighted diffs and ship updates with a single click.'
   }
 ];
 
 const faqs = [
   {
-    question: 'Codexは既存ツールと連携できますか？',
+    question: 'Can Codex integrate with our existing tools?',
     answer:
-      'はい。Slack、Notion、GitHub、Jiraなど主要コラボレーションツールとの連携コネクタを標準提供しています。'
+      'Yes. We provide native connectors for Slack, Notion, GitHub, Jira, and other major collaboration platforms.'
   },
   {
-    question: 'セキュリティ面はどのように担保されていますか？',
+    question: 'How does Codex handle security?',
     answer:
-      'SOC 2 Type IIを取得済みで、データはすべてAES-256で暗号化。アクセス制御と承認ログも細かく追跡できます。'
+      "We've achieved SOC 2 Type II, encrypt all data with AES-256, and track access controls and approval logs in detail."
   },
   {
-    question: '導入までのサポートはありますか？',
+    question: 'Do you offer onboarding support?',
     answer:
-      '専任のソリューションアーキテクトが要件定義から定着支援まで伴走します。PoCプログラムもご用意しています。'
+      'A dedicated solutions architect partners with you from requirements through rollout, and we offer a PoC program.'
   }
 ];
 
@@ -90,12 +90,12 @@ export default function HomePage() {
             <span className="h-6 w-6 rounded-md bg-gradient-to-br from-sky-400 to-emerald-300 shadow-[0_0_18px_rgba(91,140,255,0.65)]" />
             <span className="text-sm font-semibold tracking-[0.28em] text-slate-200">Codex</span>
           </Link>
-          <nav className="hidden items-center gap-8 text-sm text-slate-300 md:flex" aria-label="主要ナビゲーション">
+          <nav className="hidden items-center gap-8 text-sm text-slate-300 md:flex" aria-label="Primary navigation">
             <Link href="#features" className="transition-colors duration-200 hover:text-slate-100">
-              機能
+              Features
             </Link>
             <Link href="#workflow" className="transition-colors duration-200 hover:text-slate-100">
-              ワークフロー
+              Workflow
             </Link>
             <Link href="#faq" className="transition-colors duration-200 hover:text-slate-100">
               FAQ
@@ -103,14 +103,14 @@ export default function HomePage() {
           </nav>
           <div className="hidden items-center gap-3 md:flex">
             <Link href="mailto:hello@codex.ai" className="text-sm text-slate-300 transition-colors duration-200 hover:text-slate-100">
-              お問い合わせ
+              Contact us
             </Link>
             <Link href="#cta" className={primaryButton}>
-              無料で試す
+              Try for free
             </Link>
           </div>
           <Link href="#cta" className={`${primaryButton} md:hidden`}>
-            無料で試す
+            Try for free
           </Link>
         </div>
       </header>
@@ -119,19 +119,19 @@ export default function HomePage() {
         <div className={`${container} grid items-center gap-16 lg:grid-cols-2`}>
           <Reveal className="flex flex-col gap-8">
             <p className="inline-flex items-center gap-2 self-start rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.3em] text-sky-300">
-              チームの生産性を加速するAIオーケストレーション
+              AI orchestration that accelerates team productivity
             </p>
             <div className="space-y-6">
               <h1 className="text-4xl font-semibold leading-tight tracking-tight text-slate-50 md:text-5xl">
-                CodexでAIと共創する未来へ
+                Co-create the future with AI in Codex
               </h1>
               <p className="max-w-xl text-base text-slate-300 md:text-lg">
-                Codexは、チームの知見とAIをシームレスに統合するコラボレーションプラットフォームです。設計からレビューまで、動きのあるワークスペースでプロジェクトを推進しましょう。
+                Codex unifies your team's expertise with AI inside a seamless collaboration platform. Drive projects from design to review within a responsive workspace.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
               <Link href="#cta" className={`${primaryButton} ${glowButton}`}>
-                無料トライアルを開始
+                Start free trial
               </Link>
               <Link
                 href="https://example.com/demo"
@@ -139,7 +139,7 @@ export default function HomePage() {
                 target="_blank"
                 rel="noreferrer"
               >
-                インタラクティブデモを見る
+                View interactive demo
               </Link>
             </div>
           </Reveal>
@@ -147,24 +147,24 @@ export default function HomePage() {
           <Reveal className="lg:justify-self-end" delay={120}>
             <div className="grid gap-5 [transform:perspective(1100px)_rotateY(-8deg)_rotateX(6deg)]">
               <div className="rounded-3xl border border-white/15 bg-gradient-to-br from-slate-600/50 via-slate-900/70 to-slate-950/90 p-6 shadow-[0_24px_60px_-24px_rgba(19,27,61,0.65)] transition-transform duration-300 hover:-translate-y-1.5 hover:border-emerald-300/60">
-                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">ライブキャンバス</span>
-                <strong className="mt-3 block text-lg text-slate-50">共同編集セッション開始</strong>
+                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">Live Canvas</span>
+                <strong className="mt-3 block text-lg text-slate-50">Start co-editing session</strong>
                 <p className="mt-3 text-sm text-slate-300">
-                  会話に合わせてAIタスクが生成され、担当者のキューに自動で割り当て。
+                  AI tasks generate alongside the conversation and route to each owner's queue automatically.
                 </p>
               </div>
               <div className="rounded-3xl border border-white/12 bg-gradient-to-br from-slate-700/40 via-slate-900/60 to-slate-950/90 p-6 shadow-[0_24px_60px_-24px_rgba(19,27,61,0.65)] transition-transform duration-300 hover:-translate-y-1.5 hover:border-emerald-300/60">
-                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">サジェスト</span>
-                <strong className="mt-3 block text-lg text-slate-50">要約 + TODO 5件</strong>
+                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">Suggestions</span>
+                <strong className="mt-3 block text-lg text-slate-50">Summary + 5 TODOs</strong>
                 <p className="mt-3 text-sm text-slate-300">
-                  最新のナレッジから背景情報を抽出して提案します。
+                  Pulls context from the latest knowledge to shape recommendations.
                 </p>
               </div>
               <div className="rounded-3xl border border-white/12 bg-gradient-to-br from-slate-600/40 via-slate-900/60 to-slate-950/90 p-6 shadow-[0_24px_60px_-24px_rgba(19,27,61,0.65)] transition-transform duration-300 hover:-translate-y-1.5 hover:border-emerald-300/60">
-                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">アクティビティ</span>
-                <strong className="mt-3 block text-lg text-slate-50">レビュー完了</strong>
+                <span className="text-xs font-semibold uppercase tracking-[0.4em] text-sky-300">Activity</span>
+                <strong className="mt-3 block text-lg text-slate-50">Review complete</strong>
                 <p className="mt-3 text-sm text-slate-300">
-                  変更差分を自動ハイライト。承認者は1クリックで公開。
+                  Highlights changes automatically so approvers publish in one click.
                 </p>
               </div>
             </div>
@@ -184,9 +184,9 @@ export default function HomePage() {
       <section className="py-28" id="features">
         <div className={container}>
           <Reveal className="mb-16 max-w-2xl space-y-5">
-            <h2 className="text-3xl font-semibold text-slate-50 md:text-4xl">プロダクトの特長</h2>
+            <h2 className="text-3xl font-semibold text-slate-50 md:text-4xl">Product highlights</h2>
             <p className="text-base text-slate-300 md:text-lg">
-              構想フェーズからリリースまで、CodexはAIとの対話をチームのフローに馴染ませます。セキュアでスピーディーな業務変革を実現します。
+              From ideation to launch, Codex weaves AI conversations into your team's flow for a secure, accelerated transformation.
             </p>
           </Reveal>
           <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
@@ -209,10 +209,10 @@ export default function HomePage() {
         <div className={`${container} grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]`}>
           <Reveal className="space-y-6">
             <h2 className="text-3xl font-semibold text-white md:text-4xl">
-              ライブワークフローでチームが止まらない
+              Live workflows keep the team moving
             </h2>
             <p className="text-base text-slate-300 md:text-lg">
-              CodexはAIエージェントを統合し、マルチステップの業務を滑らかに進めます。視覚的なタイムラインで進捗と依存関係を一目で把握できます。
+              Codex orchestrates AI agents to glide through multi-step work with ease, while a visual timeline makes progress and dependencies clear at a glance.
             </p>
           </Reveal>
           <ol className="grid gap-6">
@@ -238,9 +238,9 @@ export default function HomePage() {
       <section className="py-28" id="faq">
         <div className={`${container} space-y-12`}>
           <Reveal className="max-w-2xl space-y-4">
-            <h2 className="text-3xl font-semibold text-white md:text-4xl">よくあるご質問</h2>
+            <h2 className="text-3xl font-semibold text-white md:text-4xl">Frequently asked questions</h2>
             <p className="text-base text-slate-300 md:text-lg">
-              エンタープライズでの導入に関する懸念を解消するための情報をご紹介します。
+              Find answers to the most common questions about adopting Codex at enterprise scale.
             </p>
           </Reveal>
           <div className="grid gap-5 md:grid-cols-2">
@@ -261,13 +261,13 @@ export default function HomePage() {
       <section className="bg-[#0b1020]/95 py-28" id="cta">
         <div className={`${container} flex justify-center`}>
           <Reveal className="w-full max-w-3xl rounded-[32px] border border-white/10 bg-gradient-to-br from-sky-400/20 via-indigo-500/10 to-transparent p-12 text-center shadow-[0_32px_90px_-32px_rgba(22,33,82,0.85)]">
-            <h2 className="text-3xl font-semibold text-white md:text-4xl">AIとの協働を、もっと自然に。</h2>
+            <h2 className="text-3xl font-semibold text-white md:text-4xl">Make working with AI feel natural.</h2>
             <p className="mt-6 text-base text-slate-200/90 md:text-lg">
-              実際のワークフローに合わせたデモンストレーションをご用意しています。まずはお気軽にお問い合わせください。
+              We tailor demos to your real workflows, so reach out and we'll guide you through the experience.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Link href="mailto:hello@codex.ai" className={`${primaryButton} min-w-[210px]`}>
-                専任チームに相談する
+                Talk with our team
               </Link>
               <Link
                 href="https://example.com/demo"
@@ -275,7 +275,7 @@ export default function HomePage() {
                 target="_blank"
                 rel="noreferrer"
               >
-                デモ動画を視聴する
+                Watch demo video
               </Link>
             </div>
           </Reveal>
@@ -298,7 +298,7 @@ export default function HomePage() {
               target="_blank"
               rel="noreferrer"
             >
-              セキュリティ
+              Security
             </Link>
             <Link
               href="https://example.com/legal"
@@ -306,7 +306,7 @@ export default function HomePage() {
               target="_blank"
               rel="noreferrer"
             >
-              利用規約
+              Terms
             </Link>
             <Link
               href="https://example.com/privacy"
@@ -314,7 +314,7 @@ export default function HomePage() {
               target="_blank"
               rel="noreferrer"
             >
-              プライバシー
+              Privacy
             </Link>
           </div>
         </div>
